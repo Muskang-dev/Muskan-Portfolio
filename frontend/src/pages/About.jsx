@@ -81,6 +81,16 @@ export default function About() {
                       </li>
                     ))}
                   </ul>
+                  {e.certificateUrl && (
+                    <a
+                      href={e.certificateUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-block font-mono text-xs text-signal hover:underline"
+                    >
+                      View certificate ↗
+                    </a>
+                  )}
                 </div>
               </div>
             ))}
@@ -122,6 +132,16 @@ export default function About() {
                     <div>
                       <p className="text-sm text-ink">{c.title}</p>
                       <p className="text-xs text-muted">{c.issuer}</p>
+                      {c.url && (
+                        <a
+                          href={c.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-1 inline-block font-mono text-xs text-signal hover:underline"
+                        >
+                          View ↗
+                        </a>
+                      )}
                     </div>
                   </li>
                 ))}
