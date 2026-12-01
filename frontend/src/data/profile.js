@@ -23,6 +23,18 @@ export const education = {
 
 export const experience = [
   {
+    role: "MERN Stack Development Intern",
+    org: "Edulogy Institute (Edulogy Private Limited)",
+    orgNote: "Summer Internship-III · Offline, 4-Week Program",
+    period: "Oct 2026 – Nov 2026",
+    points: [
+      "Completed a 4-week offline Summer Internship-III program in MERN Stack Development (MongoDB, Express.js, React.js, Node.js)",
+      "Awarded Grade A++ on completion of the program",
+      "Certificate No. 2K26-INTR-35892, issued 18 Nov 2026 and verifiable through the QR code on the certificate",
+    ],
+    certificateUrl: "/certificates/edulogy-mern-internship.pdf",
+  },
+  {
     role: "Web Development Intern",
     org: "Swiftly Seva Multi-Utility Pvt. Ltd.",
     orgNote: "Online, 42-Day / 30-Hour Program",
@@ -51,6 +63,11 @@ export const achievements = [
 ];
 
 export const certifications = [
+  {
+    title: "MERN Stack Development Internship (Grade A++)",
+    issuer: "Edulogy Institute · Nov 2026",
+    url: "/certificates/edulogy-mern-internship.pdf",
+  },
   {
     title: "Cybersecurity Essentials",
     issuer: "Cisco Networking Academy",
