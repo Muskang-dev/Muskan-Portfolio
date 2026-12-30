@@ -1,8 +1,6 @@
 import { useEffect, useState } from "react";
 
-// The site's signature element: a diagnostic-readout style status bar,
-// echoing the dashboards Mohammad has actually built (BankEase's
-// role-based panels, InterviewAI's report views).
+// The site's signature element: a diagnostic-readout style status bar.
 export default function StatusBar({ stats }) {
   const [tick, setTick] = useState(0);
   useEffect(() => {

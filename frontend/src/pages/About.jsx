@@ -149,17 +149,19 @@ export default function About() {
             </div>
           )}
 
-          <div className="panel p-6">
-            <p className="eyebrow">Achievements</p>
-            <ul className="mt-3 space-y-3">
-              {(achievements || []).map((a, i) => (
-                <li key={i} className="flex gap-3 text-sm text-muted">
-                  <span className="font-mono text-xs text-data">{String(i + 1).padStart(2, "0")}</span>
-                  {a}
-                </li>
-              ))}
-            </ul>
-          </div>
+          {achievements?.length > 0 && (
+            <div className="panel p-6">
+              <p className="eyebrow">Achievements</p>
+              <ul className="mt-3 space-y-3">
+                {(achievements || []).map((a, i) => (
+                  <li key={i} className="flex gap-3 text-sm text-muted">
+                    <span className="font-mono text-xs text-data">{String(i + 1).padStart(2, "0")}</span>
+                    {a}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     </div>

@@ -119,7 +119,7 @@ export default function Home() {
         <StatusBar
           stats={[
             { label: "CGPA", value: "7.96", unit: "/10" },
-            { label: "DSA SOLVED", value: "100+" },
+            { label: "INTERNSHIPS", value: "2" },
             { label: "PROJECTS SHIPPED", value: projectCount ? `${projectCount}` : "2" },
             { label: "FULL-STACK APPS LIVE", value: "2" },
           ]}

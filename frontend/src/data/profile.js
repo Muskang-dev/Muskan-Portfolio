@@ -11,7 +11,7 @@ export const profile = {
   github: `https://github.com/${GITHUB_USERNAME}`,
   leetcode: "https://leetcode.com/u/muskang-dev/",
   summary:
-    "Full-stack web developer and Computer Science (AI) student with hands-on experience building responsive, production-ready applications using JavaScript, Node.js, React.js, and MongoDB. Strong problem-solving ability backed by 100+ DSA solutions, with exposure to secure web development practices through government-affiliated cybersecurity training.",
+    "Full-stack web developer and Computer Science (AI) student with hands-on experience building responsive, production-ready applications using JavaScript, Node.js, React.js, and MongoDB. Experienced in developing RESTful APIs, implementing secure authentication, integrating third-party services, and designing interactive dashboards for real-world applications.",
 };
 
 export const education = {
@@ -42,7 +42,6 @@ export const experience = [
     points: [
       "Completed a structured online internship covering HTML, CSS, and JavaScript, culminating in a small responsive website project built from scratch",
       "Studied a reference module on Prompt Engineering, covering AI interaction design and effective prompt-writing practices",
-      "Contributed to the development of SwiftlySewa Netbanking, a live project handled during the internship, gaining exposure to real-world feature development and review cycles",
       "Practiced translating design requirements into functional, responsive front-end code while coordinating with a remote program team",
       "Achieved an Excellent performance rating (top grade band) on completion of the program, as assessed by the program coordinators",
     ],
@@ -50,17 +49,15 @@ export const experience = [
 ];
 
 export const skills = {
-  Languages: ["Python", "JavaScript", "C", "C++", "HTML5", "CSS3"],
+  Languages: ["Python", "JavaScript", "C", "HTML5", "CSS3"],
   "Frameworks & Libraries": ["Node.js", "Express.js", "React.js", "Bootstrap 5", "Tailwind CSS", "EJS"],
   Databases: ["MongoDB", "MongoDB Atlas", "Mongoose ODM"],
   "Tools & Platforms": ["Git", "GitHub", "VS Code", "Render", "Hoppscotch", "Vercel"],
   "Core CS": ["Data Structures & Algorithms", "OOP", "Operating Systems", "DBMS", "Computer Networks"],
 };
 
-export const achievements = [
-  "1st Rank, College Coding Contest — organized by the College Coding Club",
-  "100+ DSA problems solved across LeetCode, GeeksforGeeks, CodeChef, and HackerRank",
-];
+// Add entries here to show the Achievements panel on the About page.
+export const achievements = [];
 
 export const certifications = [
   {
